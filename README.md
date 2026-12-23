@@ -2,6 +2,18 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></p>
 
+## At a glance
+
+```mermaid
+flowchart LR
+n0["Codebase"] --> n1["StoryCode"] --> n2["Plain-language story"]
+n3["An event"] --> n4["TinyWorld"] --> n5["Characters react"]
+n6["Voice sample"] --> n7["DreamVoice"] --> n8["Bedtime story"]
+n9["Receipt photo"] --> n10["Bonsai"] --> n11["Spending split"]
+classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
+class n0,n1,n10,n11,n2,n3,n4,n5,n6,n7,n8,n9 s
+```
+
 My apps for the Build Small Hackathon (Hugging Face × Gradio, June 2026), built around small open models.
 
 | App | What it does | Code |
@@ -15,7 +27,6 @@ The fifth entry, [DoodleBook](https://github.com/Sushruths04/Doodle-book), turns
 
 ## StoryCode
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"></p>
 
 Upload a codebase and get its story in plain language, a map of how the files connect, and what is safe to edit.
 
@@ -27,7 +38,6 @@ Upload a codebase and get its story in plain language, a map of how the files co
 
 ## TinyWorld
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></p>
 
 Type an event and watch a neighbourhood of AI characters react, in their own voices.
 
@@ -39,7 +49,6 @@ Type an event and watch a neighbourhood of AI characters react, in their own voi
 
 ## DreamVoice
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></p>
 
 Bedtime stories told in a parent's own voice, in English or Kannada.
 
@@ -49,7 +58,6 @@ Bedtime stories told in a parent's own voice, in English or Kannada.
 
 ## Bonsai
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Modal-1B1B1B?style=for-the-badge" alt="Modal"></p>
 
 Photograph a receipt, see where the money went, and split items between people.
 
