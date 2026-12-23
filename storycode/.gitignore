@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+data/
+*.db
+.gradio/
+.DS_Store
+*.egg-info/
+.pytest_cache/
+uploads/

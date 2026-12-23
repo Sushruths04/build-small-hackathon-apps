@@ -1,0 +1,11 @@
+gradio>=6.18.0
+spaces
+transformers
+torch
+accelerate
+voxcpm
+cohere
+soundfile
+numpy
+sentencepiece
+httpx

@@ -1,0 +1,12 @@
+# DreamVoice — Hugging Face Spaces (ZeroGPU via Dockerfile)
+# torch is installed separately in Dockerfile (needs CUDA index URL)
+gradio==6.18.0
+voxcpm==2.0.3
+soundfile>=0.12.0
+librosa>=0.10.0
+numpy<2.0.0
+transformers>=4.46.0
+accelerate>=0.25.0
+huggingface_hub>=0.20.0
+sentencepiece>=0.1.99
+git+https://github.com/VarunGumma/IndicTransToolkit.git

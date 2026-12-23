@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Secrets
+.env
+*.key
+
+# Generated audio / temp
+tmp/
+*.wav
+*.mp3
+saved_voices/
+# Keep a single committed sample clip if you add one.
+!sample_voice.wav
+
+# HF / model caches
+.cache/
+models/
+
+# Training data + checkpoints (on Modal volumes / HuggingFace Hub)
+comparison/
+comparison_kannada/
+publish/
+finetune/data/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
