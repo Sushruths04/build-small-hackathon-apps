@@ -22,7 +22,6 @@ tags:
 
 ## Source
 
-Public repository: https://github.com/Sushruths04/bonsai
 
 Built with **OpenAI Codex**; see the commit history for Codex-attributed
 commits.

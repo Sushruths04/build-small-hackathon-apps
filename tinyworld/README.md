@@ -25,7 +25,6 @@ A tiny life-sim town where AI characters react unpredictably, follow routines, a
 
 ## Source
 
-Public GitHub repo: [Sushruths04/tinyworld-reactive-neighborhood](https://github.com/Sushruths04/tinyworld-reactive-neighborhood)
 
 Built with OpenAI Codex. See the commit history for Codex-attributed commits.
 

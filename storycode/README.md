@@ -30,7 +30,6 @@ and **Safe to Edit**.
 
 ## Source
 
-Public source: https://github.com/Sushruths04/vibecode-storyboard
 
 This project was built with OpenAI Codex; see the commit history for
 Codex-attributed commits.

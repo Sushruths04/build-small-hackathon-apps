@@ -23,7 +23,7 @@ Upload a codebase and get its story in plain language, a map of how the files co
 
 **How it works:** Static analysis finds the facts first; MiniCPM4.1-8B only explains them.
 
-[Code and setup](storycode/README.md) · [Original repository with full history](https://github.com/Sushruths04/vibecode-storyboard)
+[Code and setup](storycode/README.md)
 
 ## TinyWorld
 
@@ -35,7 +35,7 @@ Type an event and watch a neighbourhood of AI characters react, in their own voi
 
 **How it works:** Each character has a mood, a short memory and relationships.
 
-[Code and setup](tinyworld/README.md) · [Original repository with full history](https://github.com/Sushruths04/tinyworld-reactive-neighborhood)
+[Code and setup](tinyworld/README.md)
 
 ## DreamVoice
 
@@ -45,7 +45,7 @@ Bedtime stories told in a parent's own voice, in English or Kannada.
 
 **How it works:** A small model writes the story; VoxCPM2 or IndicF5 reads it in the cloned voice.
 
-[Code and setup](dreamvoice/README.md) · [Original repository with full history](https://github.com/Sushruths04/moonlit-voice)
+[Code and setup](dreamvoice/README.md)
 
 ## Bonsai
 
@@ -57,4 +57,4 @@ Photograph a receipt, see where the money went, and split items between people.
 
 **How it works:** MiniCPM-V reads each item; Open Food Facts gives the category.
 
-[Code and setup](bonsai/README.md) · [Original repository with full history](https://github.com/Sushruths04/bonsai)
+[Code and setup](bonsai/README.md)
