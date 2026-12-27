@@ -1,8 +1,8 @@
-<img src="docs/media/header.webp" width="100%" alt="Four small apps. Small AI models doing one useful thing each.">
+<img src="docs/media/header.webp" width="100%" alt="Four small apps. Four apps built on small AI models, June 2026.">
 
-**What can a small AI model do if you give it one clear job?** Four answers, built in June 2026 for the Build Small Hackathon by Hugging Face and Gradio.
+Four apps that each give a small AI model one clear job. Built in June 2026 for the Build Small Hackathon by Hugging Face and Gradio.
 
-<img src="docs/media/how-it-works.webp" width="100%" alt="StoryCode explains a codebase as a story. TinyWorld is a neighbourhood that reacts to you. DreamVoice tells bedtime stories in a parent's voice. Bonsai reads receipts and splits the bill.">
+<img src="docs/media/how-it-works.webp" width="100%" alt="StoryCode: Explains a codebase as a story. TinyWorld: A neighbourhood that reacts to you. DreamVoice: Bedtime stories in a parent’s voice. Bonsai: Reads receipts and splits the bill.">
 
 ## StoryCode
 
